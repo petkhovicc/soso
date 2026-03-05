@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você</title>
+    <style>
+        /* Estilização do Fundo */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ffebee; /* Um rosa bem clarinho */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: #d32f2f;
+            font-size: 3rem;
+            margin-bottom: 100px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* O Coração */
+        .heart {
+            position: relative;
+            width: 100px;
+            height: 100px;
+            background-color: #ff1744;
+            margin: 0 auto;
+            transform: rotate(-45deg);
+            animation: pulse 1.2s infinite; /* Chamada da animação */
+        }
+
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: #ff1744;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -50px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: 50px;
+            top: 0;
+        }
+
+        /* Animação de Pulsar */
+        @keyframes pulse {
+            0% {
+                transform: rotate(-45deg) scale(1);
+            }
+            15% {
+                transform: rotate(-45deg) scale(1.2);
+            }
+            30% {
+                transform: rotate(-45deg) scale(1);
+            }
+            45% {
+                transform: rotate(-45deg) scale(1.1);
+            }
+            60% {
+                transform: rotate(-45deg) scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>eu gosto de vc</h1>
+        <div class="heart"></div>
+    </div>
+<video width="640" height="360" controls autoplay muted>
+  <source src="videoplayback.mp4" type="video/mp4">
+  Seu navegador não suporta a tag de vídeo.
+</video>
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
